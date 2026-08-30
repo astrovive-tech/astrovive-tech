@@ -6,7 +6,7 @@
 
 [Website](https://astrovive.tech) · [LiteSite](https://litesite.astrovive.tech) · [Open-source skills](https://github.com/astrovive-tech/skills)
 
-Astrovive Technology is a founder-led software company based in Hong Kong. We help businesses turn ambiguous real-world problems into clear, testable systems—and carry the work from product and architecture decisions through implementation and production.
+Astrovive Technology is a founder-led software company working internationally through a remote-first model. We help businesses turn ambiguous real-world problems into clear, testable systems—and carry the work from product and architecture decisions through implementation and production.
 
 We are deliberately small. Work is led directly by an experienced engineer, while AI agents expand execution capacity without replacing technical judgment or accountability.
 
@@ -37,7 +37,11 @@ We publish reusable instructions that help coding agents make better engineering
 
 ## Founder-led engineering
 
-Astrovive is led by [Ray](https://github.com/rayw000), a software architect and open-source contributor with experience across large-scale systems, cloud infrastructure, and developer tooling. The company is designed around direct responsibility: the person making the technical judgment stays close to the implementation and the outcome.
+Astrovive was founded by [Ray](https://github.com/rayw000), a software architect with more than 15 years of experience designing and operating web and cloud systems. Before starting Astrovive, he spent more than a decade at Tencent and Tencent Music, leading infrastructure and backend projects serving hundreds of millions of users.
+
+He built and maintained a complete Kubernetes ecosystem across bare-metal and cloud environments for over five years, including a zero-downtime migration to Tencent Cloud. His open-source contributions include work on Node.js, Google V8, and Spacemacs, with a focus on performance and developer tooling.
+
+Ray lives in Beijing and leads Astrovive remotely. The company is designed to work across borders without separating technical judgment from implementation: the person making the architecture decisions stays close to the code, delivery, and outcome.
 
 ## Work with us
 
