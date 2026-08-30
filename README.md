@@ -1,5 +1,9 @@
 <!-- Mirror of https://github.com/astrovive-tech/.github/blob/main/profile/README.md, which GitHub renders on the organization page. -->
 
+<p align="center">
+  <img src="assets/logo.png" alt="Astrovive Technology logo" width="160">
+</p>
+
 # Astrovive Technology
 
 **Clear thinking. Proportionate architecture. Dependable software.**
