@@ -4,7 +4,7 @@
 
 **Clear thinking. Proportionate architecture. Dependable software.**
 
-[Website](https://astrovive.tech) · [LiteSite](https://litesite.dev) · [Open-source skills](https://github.com/astrovive-tech/skills)
+[Website](https://astrovive.tech) · [LiteSite](https://litesite.astrovive.tech) · [Open-source skills](https://github.com/astrovive-tech/skills)
 
 Astrovive Technology is a founder-led software company based in Hong Kong. We help businesses turn ambiguous real-world problems into clear, testable systems—and carry the work from product and architecture decisions through implementation and production.
 
@@ -27,7 +27,7 @@ We are deliberately small. Work is led directly by an experienced engineer, whil
 
 ## What we are building
 
-### [LiteSite](https://litesite.dev)
+### [LiteSite](https://litesite.astrovive.tech)
 
 LiteSite turns existing company materials—or an existing public website—into a modern static business website. The result is a complete website package the company can deploy, own, and keep, without being locked into a proprietary platform or perpetual subscription.
 
@@ -37,7 +37,7 @@ We publish reusable instructions that help coding agents make better engineering
 
 ## Founder-led engineering
 
-Astrovive is led by Ray, a software architect and open-source contributor with experience across large-scale systems, cloud infrastructure, and developer tooling. The company is designed around direct responsibility: the person making the technical judgment stays close to the implementation and the outcome.
+Astrovive is led by [Ray](https://github.com/rayw000), a software architect and open-source contributor with experience across large-scale systems, cloud infrastructure, and developer tooling. The company is designed around direct responsibility: the person making the technical judgment stays close to the implementation and the outcome.
 
 ## Work with us
 
